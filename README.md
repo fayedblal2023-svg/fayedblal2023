@@ -3,7 +3,7 @@
 **Flutter & Full-Stack Mobile Developer**  
 Shibin El-Kom, Menoufia, Egypt
 
-[Download ATS CV (PDF)](https://www.google.com/search?q=.%2FBelal%2520Abdullah%2520Fayed%2520-%2520ATS%2520CV.pdf) | [LinkedIn](https://linkedin.com/in/fayedblal) | [GitHub Repositories](https://github.com/fayedblal2025-boop?tab=repositories) | [Email](mailto:fayedblal2023@gmail.com)
+[Download ATS CV (PDF)]([https://www.google.com/search?q=.%2FBelal%2520Abdullah%2520Fayed%2520-%2520ATS%2520CV.pdf](https://drive.google.com/file/d/17BSWKqkj3v9etchEYlQR19sxzDDUoG11/edit)) | [LinkedIn](https://linkedin.com/in/fayedblal) | [GitHub Repositories](https://github.com/fayedblal2025-boop?tab=repositories) | [Email](mailto:fayedblal2023@gmail.com)
 
 ---
 
