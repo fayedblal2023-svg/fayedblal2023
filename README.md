@@ -1,65 +1,85 @@
-# Hi there, I'm Belal Abdullah Fayed 👋
-### Flutter & Full-Stack Mobile Developer | Software Engineer
+# Belal Abdullah Fayed
 
-Passionate Mobile Application Developer with hands-on experience architecting scalable, enterprise-grade mobile systems using **Flutter & Dart**, backed by robust **Node.js** services and **Clean Architecture**. Strong foundational background in **Computer Science & Mathematics**.
+**Flutter & Full-Stack Mobile Developer**  
+Shibin El-Kom, Menoufia, Egypt
 
----
-
-### 🚀 Tech Stack & Tools
-
-- **Mobile Technologies:** Flutter, Dart, BLoC / Cubit, Responsive UI, RTL/LTR Localization
-- **Architecture & Design:** Clean Architecture (Data, Domain, Presentation), Feature-First Structure, MVVM, SOLID Principles
-- **Backend & APIs:** Node.js, Express.js, RESTful APIs, Dio (Interceptors & Error Handling), JWT Authentication
-- **Databases & Cloud:** MS SQL Server, PostgreSQL, Firebase Auth, Cloud Firestore, Supabase
-- **Payments & Integrations:** Paymob Payment Gateway, Video Streaming, File Handling
-- **Tools & Testing:** Git, GitHub, Postman, VS Code, Android Studio
+[Download ATS CV (PDF)](https://www.google.com/search?q=.%2FBelal%2520Abdullah%2520Fayed%2520-%2520ATS%2520CV.pdf) | [LinkedIn](https://linkedin.com/in/fayedblal) | [GitHub Repositories](https://github.com/fayedblal2025-boop?tab=repositories) | [Email](mailto:fayedblal2023@gmail.com)
 
 ---
 
-### 🌟 Featured Enterprise Project
+## About Me
 
-#### 🎓 [Edutrack Pro — Smart Learning & Academy Management System (LMS)]
-> **Role:** Full-Stack Mobile Developer (Flutter & Node.js)  
-> **Tech Stack:** Flutter, Dart, BLoC / Cubit, Clean Architecture, Node.js, Express.js, MS SQL Server / PostgreSQL, RESTful APIs, JWT, Dio, Paymob, FL Chart.
-
-- **Multi-Role System:** Architected a cross-platform mobile ecosystem serving three distinct roles (**Student / Teacher / Admin**) to automate academy and educational workflows.
-- **Enterprise Architecture:** Built on **Clean Architecture** (Data, Domain, and Presentation layers) with **BLoC/Cubit** for predictable state flow and modular maintainability.
-- **Backend & Security:** Engineered RESTful backend services using Node.js & Express with JWT role-based authorization, rate limiting, and an optimized relational database schema (MS SQL Server / PostgreSQL).
-- **Payment & Analytics:** Integrated **Paymob** payment gateway for course fees and digital subscriptions, alongside interactive student performance dashboards using **FL Chart**.
-- **Content & Localization:** Implemented a secure multi-format resource distribution module (PDFs, slides, video streaming) and dynamic **Arabic (RTL) / English (LTR)** localization.
+Flutter & Full-Stack Mobile Developer passionate about creating scalable, clean, user-friendly, and cross-platform mobile applications using **Flutter, Dart, BLoC/Cubit, Node.js, .NET MAUI, and Clean Architecture**. Experienced in architecting multi-role enterprise systems, building secure RESTful APIs, and integrating third-party services including **Paymob, Firebase, and Supabase**, backed by a solid academic foundation in Mathematics and Computer Science.
 
 ---
 
-### 📂 Other Key Projects
+## Technical Skills
 
-#### 🏷️ [Coupons Application (Production App)]
-- Built with **Flutter, Dio, REST API, Cubit**.
-- Features subscription-based coupon access, API error handling via Dio, and an **Admin Control Panel**.
-- **Published on Google Play.**
-
-#### 🛍️ [E-Commerce Application (Clean Architecture & Supabase)](https://github.com/blalfayed/ecommerce_supabase)
-- Built with **Flutter, Supabase Auth/Database, Cubit, Clean Architecture**.
-- Implemented full auth sessions, product catalog, cart logic, and modular layer separation.
-
-#### 💬 [Real-Time Chat Application](https://github.com/blalfayed/chat_app)
-- Built with **Flutter, Firebase Authentication, Cloud Firestore Streams**.
-- Real-time instant messaging, active session handling, and responsive message feeds.
-
-#### 👗 [Clothes E-Commerce with Admin Panel]
-- Built with **Flutter, Dio, Cubit, REST API**.
-- Full user purchase workflow + comprehensive Admin Panel to manage catalog, stock, brands, and shipments.
+| Category | Technologies & Concepts |
+| :--- | :--- |
+| **Languages & Frameworks** | Flutter, Dart, Node.js, Express.js, C#, .NET MAUI, XAML |
+| **Architecture & Concepts** | Clean Architecture (Data, Domain, Presentation), MVVM, Feature-First, SOLID Principles, GetIt / Injectable DI, OOP |
+| **State Management & Routing** | BLoC, Cubit (Reactive State & Local/Remote Data Synchronization), GoRouter (Auth / RBAC / KYC Guards) |
+| **Backend & APIs** | RESTful APIs, Dio (Custom Interceptors & Token Refresh), JWT Authentication, Firebase (Auth, Firestore), Supabase (PostgREST, Realtime WebSockets, Storage, PL/pgSQL RPC) |
+| **Databases & Storage** | MS SQL Server, PostgreSQL (Row-Level Security / RLS), Cloud Firestore, SQLite, Hive, FlutterSecureStorage, Shared Preferences |
+| **Integrations, IDEs & Tools** | Paymob Payment Gateway, OpenStreetMap (Haversine Geofencing), FL Chart, Material 3, Git, GitHub, VS Code, Android Studio, Visual Studio, Postman |
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=blalfayed&show_icons=true&theme=radical" alt="Belal's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=blalfayed&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+## Featured Projects
+
+### 1. Khadamat — Multi-Role On-Demand Home Services Marketplace
+**Repository:** [github.com/fayedblal2025-boop/service_app](https://github.com/fayedblal2025-boop/service_app)  
+**Stack:** Flutter, Dart, BLoC/Cubit, Supabase, Clean Architecture, GetIt/Injectable, GoRouter, Dio, PostgreSQL (RLS), FL Chart
+
+- Architected a cross-platform (Mobile, Tablet, Web) home-services marketplace using Feature-First Clean Architecture, SOLID principles, BLoC/Cubit, and GetIt/Injectable DI supporting 3 distinct roles (Customer, Technician, Admin).
+- Engineered a real-time bidding, order-tracking, and live chat workflow powered by Supabase (PostgREST, Realtime WebSockets, Storage), complete with voice-note fault recording, multi-image uploads, and OpenStreetMap Haversine geofencing.
+- Secured authentication and multi-role authorization via encrypted JWT persistence (FlutterSecureStorage), GoRouter Auth/RBAC/KYC route guards, Dio token-refresh interceptors, and PostgreSQL Row-Level Security (RLS) policies.
+- Built an adaptive Material 3 Admin & Financial Dashboard (`fl_chart`) with technician KYC verification, dispute & chat auditing, and atomic PL/pgSQL RPC transactions for cash-on-delivery commission ledgers and settlements.
+
+### 2. Edutrack Pro — Smart Learning & Academy Management System (LMS)
+**Type:** Enterprise Project  
+**Stack:** Flutter, Dart, BLoC/Cubit, Clean Architecture, Node.js, Express.js, SQL, REST APIs, JWT, Dio, Paymob, FL Chart
+
+- Architected an end-to-end, multi-role mobile system (Student / Teacher / Admin) using Flutter and Clean Architecture, alongside Node.js/Express backend microservices with JWT role-based authentication, rate limiting, and relational SQL schemas.
+- Integrated Paymob gateway for digital payments, FL Chart for academic analytics, and a secure multi-format lesson resource module with dynamic Arabic (RTL) and English (LTR) localization.
+
+### 3. Coupons Application
+**Status:** Published on Google Play  
+**Stack:** Flutter, Dio (Custom Interceptors), Cubit, RESTful API, Admin Control Panel
+
+- Developed a production coupons mobile app with subscription-based access workflows, session authentication, and a dedicated administrative control panel to manage and publish real-time coupon updates.
+
+### 4. E-Commerce Application (Supabase) — Etara App
+**Repository:** [github.com/fayedblal2025-boop/Etara_App](https://github.com/fayedblal2025-boop/Etara_App)  
+**Stack:** Flutter, Supabase Auth & Database, Cubit, Clean Architecture
+
+- Built a scalable e-commerce app structured across Data, Domain, and Presentation layers, integrating Supabase Authentication and real-time database for inventory management, favorites, and shopping cart workflows.
+
+### 5. Clothes E-Commerce Application
+**Type:** Flutter & REST API  
+**Stack:** Flutter, Cubit, Dio, RESTful API, Admin Management Module
+
+- Engineered a fashion shopping application featuring complete authentication flows (login, registration, forgot/reset password) and an integrated admin panel to manage products, categories, brands, and shipping logistics.
+
+### Additional Open-Source Flutter Applications
+- **Courses App** (Flutter, Firebase, SQLite): [github.com/blalfayed/course_app](https://github.com/blalfayed/course_app)
+- **Todo App** (Flutter, SQLite, Cubit): [github.com/blalfayed/todo_cubit](https://github.com/blalfayed/todo_cubit)
+- **Notes App** (Flutter, SQLite, Cubit): [github.com/blalfayed/notes_app_flutter](https://github.com/blalfayed/notes_app_flutter)
 
 ---
 
-### 📬 Let's Connect
+## Education & Languages
+
+- **Education:** Bachelor of Science in Mathematics and Computer Science — Faculty of Science, Menoufia University, Egypt
+- **Languages:** Arabic (Native) | English (Intermediate — Good technical & documentation proficiency)
+
+---
+
+## Contact
+
+- **Email:** fayedblal2023@gmail.com
+- **Phone:** (+20) 010 6211 1698
+- **WhatsApp:** (+20) 015 5413 4653
 - **LinkedIn:** [linkedin.com/in/fayedblal](https://linkedin.com/in/fayedblal)
-- **Email:** [fayedblal2023@gmail.com](mailto:fayedblal2023@gmail.com)
-- **WhatsApp:** [+201554134653](https://wa.me/201554134653)
+- **GitHub:** [github.com/fayedblal2025-boop](https://github.com/fayedblal2025-boop?tab=repositories)
